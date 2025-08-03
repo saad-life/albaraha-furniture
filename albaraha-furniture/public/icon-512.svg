@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- Background -->
+  <rect width="512" height="512" rx="64" fill="#000000"/>
+  
+  <!-- Furniture icon -->
+  <path d="M384 256H128c-11.8 0-21.3 9.6-21.3 21.3v42.7c0 11.8 9.6 21.3 21.3 21.3h256c11.8 0 21.3-9.6 21.3-21.3v-42.7c0-11.8-9.6-21.3-21.3-21.3z" fill="#D4AF37"/>
+  <path d="M362.7 341.3H149.3c-5.9 0-10.7 4.8-10.7 10.7v21.3c0 5.9 4.8 10.7 10.7 10.7h213.3c5.9 0 10.7-4.8 10.7-10.7V352c0-5.9-4.8-10.7-10.7-10.7z" fill="#D4AF37"/>
+  <path d="M341.3 170.7H170.7c-5.9 0-10.7 4.8-10.7 10.7v74.7h192v-74.7c0-5.9-4.8-10.7-10.7-10.7z" fill="#D4AF37"/>
+  
+  <!-- Text -->
+  <text x="256" y="416" font-family="sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#FFFFFF">ALBARAHA</text>
+</svg>
